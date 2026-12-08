@@ -1,2 +1,2 @@
-# ln-clip
+# LN-Clip
 LN Clip update
